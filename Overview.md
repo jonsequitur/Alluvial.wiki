@@ -25,7 +25,11 @@ These are referred to respectively as the cursor position and the batch count. I
 
 ### Aggregators
  
-Once you have a batch of data from a stream, you want to do something with it, whether take some action or project it into some shape. This is the role of Aggregators. They receive the data along with a prior aggregated state, update the state using the data, and return a new state. They are pure functional constructs. They can be assembled into pipelines to add concerns such as storage and telemetry. 
+Once you have a batch of data from a stream, you want to do something with it, whether take some action or project it into some shape. This is the role of aggregators. They receive batches of data along with a prior aggregated state, update the state using the data, and return a new state. They are pure functional constructs. They can be assembled into pipelines to add concerns such as storage and telemetry. 
+
+### Catchups
+
+A catchup is a kind of worker that continually polls or awaits data from a stream and, when new data arrives, it passes it to one or more aggregators that are subscribed.
 
 
 
