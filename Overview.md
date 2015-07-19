@@ -29,10 +29,8 @@ Once you have a batch of data from a stream, you want to do something with it, w
 
 ### Catchups
 
-A catchup is a kind of worker that continually polls or awaits data from a stream and, when new data arrives, it passes it to one or more aggregators that are subscribed.
+A catchup is a worker that continually polls or awaits data from a stream or a stream of streams and, when new data arrives, it passes it to one or more aggregators that are subscribed.
 
+### Distributors
 
-
-
-
-
+Streams can be partitioned so that the work of catching up a partitioned stream can be done in parallel, whether in-process or across machines. A distributor is a worker that waits for availability of a given partition and leases it out to be worked on.
