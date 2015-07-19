@@ -21,7 +21,7 @@ Streams have a very constrained query interface in order to facilitate replayabi
 * How much of the stream should be skipped because it has already been read? 
 * How many items should be returned? 
 
-These are referred to respectively as the cursor position and the batch count. In LINQ and some other query APIs, they correspond to `Skip` and `Take`.
+These are referred to respectively as the cursor position and the batch size. In LINQ and some other query APIs, they correspond to `Skip` and `Take`.
 
 ### Aggregators
  
