@@ -29,7 +29,7 @@ Once you have a batch of data from a stream, you want to do something with it, w
 
 ### Catchups
 
-A catchup is a worker that continually polls or awaits data from a stream or a stream of streams and, when new data arrives, it passes it to one or more aggregators that are subscribed.
+A catchup is a worker that continually polls or awaits data from a stream or multiple streams and, when new data arrives, it passes it to one or more aggregators that are subscribed.
 
 ### Distributors
 
