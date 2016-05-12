@@ -1,4 +1,4 @@
-There are a few core concepts that need to be understood to use Alluvial.
+These are the core concepts in Alluvial.
 
 ### [[Streams|Streams]]
 
